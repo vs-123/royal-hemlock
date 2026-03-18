@@ -1,6 +1,6 @@
 :em: {sp}--{sp}
-:raw-emacs: raw.githubusercontent.com/vs-123/royal-hemlock-theme/refs/heads/main
-:raw-nvim: raw.githubusercontent.com/vs-123/royal-hemlock-nvim/refs/heads/main
+:raw-emacs: https://raw.githubusercontent.com/vs-123/royal-hemlock-theme/refs/heads/main
+:raw-nvim: https://raw.githubusercontent.com/vs-123/royal-hemlock-nvim/refs/heads/main
 
 = Royal Hemlock
 
