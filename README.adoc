@@ -1,0 +1,26 @@
+:em: {sp}--{sp}
+:raw-emacs: raw.githubusercontent.com/vs-123/royal-hemlock-theme/refs/heads/main
+:raw-nvim: raw.githubusercontent.com/vs-123/royal-hemlock-nvim/refs/heads/main
+
+= Royal Hemlock
+
+This is a meta-repository. This repository contains links to my *Royal Hemlock Theme* ported for various editors paired with screenshots.
+
+== Editors
+
+* **Emacs** {em} https://github.com/vs-123/royal-hemlock-theme
+
+image:{raw-emacs}/royal-hemlock-theme.png[Royal Hemlock Theme Screenshot -- Emacs]
+image:{raw-emacs}/mono-hemlock-theme.png[Royal Hemlock Theme Screenshot -- Emacs (Mono Variant)]
+
+* **Neovim** {em} https://github.com/vs-123/royal-hemlock-nvim
+
+image:{raw-nvim}/royal-hemlock-theme-ss.png[Royal Hemlock Theme Screenshot -- Neovim]
+
+== License
+
+All the themes above are licensed under the *GNU Affero General Public License v3.0 or later*.
+
+**NO WARRANTY PROVIDED**
+
+You may find more information in each repository.
